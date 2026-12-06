@@ -44,13 +44,20 @@ class SecurityHeaders
 
         // --- Content-Security-Policy ---
         // Sesuaikan dengan CDN yang benar-benar digunakan di proyek ini
+        $viteDevSources = '';
+        $viteConnectSources = '';
+        if (app()->environment('local') || file_exists(public_path('hot'))) {
+            $viteDevSources = ' http://127.0.0.1:5173 http://localhost:5173';
+            $viteConnectSources = ' http://127.0.0.1:5173 http://localhost:5173 ws://127.0.0.1:5173 ws://localhost:5173';
+        }
+
         $csp = implode('; ', [
             "default-src 'self'",
-            "script-src 'self' 'unsafe-inline' 'unsafe-eval' cdn.jsdelivr.net fonts.googleapis.com",
-            "style-src 'self' 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com",
+            "script-src 'self' 'unsafe-inline' 'unsafe-eval' cdn.jsdelivr.net cdn.tailwindcss.com cdnjs.cloudflare.com unpkg.com fonts.googleapis.com" . $viteDevSources,
+            "style-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdn.tailwindcss.com cdnjs.cloudflare.com unpkg.com fonts.googleapis.com fonts.gstatic.com" . $viteDevSources,
             "font-src 'self' fonts.gstatic.com cdn.jsdelivr.net data:",
             "img-src 'self' data: blob: *",
-            "connect-src 'self' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com",
+            "connect-src 'self' cdn.jsdelivr.net cdn.tailwindcss.com cdnjs.cloudflare.com unpkg.com fonts.googleapis.com fonts.gstatic.com" . $viteConnectSources,
             "media-src 'self' blob:",
             "object-src 'none'",
             "frame-ancestors 'none'",
