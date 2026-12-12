@@ -270,8 +270,17 @@
         </div>
     </footer>
 
-    <!-- PWA Install Button -->
-    <div class="fixed bottom-6 right-6 z-50">
+    <!-- Floating Action Buttons (WhatsApp & PWA Install) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+        <!-- Floating WhatsApp Button -->
+        <a href="https://wa.me/628888061522?text=Halo%20Admin%20Super%20Seed%20Academy%2C%20saya%20ingin%20bertanya%20seputar%20pendaftaran%20dan%20program%20akademi."
+            target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp"
+            class="group flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95">
+            <i class="bi bi-whatsapp text-xl leading-none"></i>
+            <span class="text-sm hidden sm:inline">Chat WhatsApp</span>
+        </a>
+
+        <!-- PWA Install Button -->
         <button id="btnInstallPwa"
             class="hidden bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-extrabold px-4 py-2 rounded-full shadow-md transition transform active:scale-95 flex items-center gap-1.5 border border-green-400 text-sm animate-pulse">
             <span>📲</span> Install Aplikasi
