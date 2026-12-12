@@ -152,7 +152,7 @@
                 <!-- Desktop CTA -->
                 <div class="hidden md:flex items-center gap-3">
                     <a href="https://ppdb.superseedacademy.id" target="_blank" rel="noopener noreferrer"
-                        class="px-5 py-2.5 bg-white hover:bg-slate-50 text-emerald-950 border border-slate-200 text-sm font-bold rounded-md transition-colors shadow-sm">
+                        class="px-5 py-2.5 bg-yellow-400 hover:bg-yellow-500 text-emerald-950 text-sm font-bold rounded-md transition-colors shadow-sm">
                         Daftar Atlet
                     </a>
                     <a href="{{ route('login') }}"
@@ -181,7 +181,7 @@
                     class="text-base font-medium text-slate-700 hover:text-brand-blue py-2 border-b border-slate-50">Pendaftaran</a>
                 <div class="pt-4 flex flex-col gap-3">
                     <a href="https://ppdb.superseedacademy.id" target="_blank" rel="noopener noreferrer"
-                        class="w-full text-center py-3 bg-white hover:bg-slate-50 border border-slate-200 rounded-md text-emerald-950 font-bold shadow-sm">
+                        class="w-full text-center py-3 bg-yellow-400 hover:bg-yellow-500 rounded-md text-emerald-950 font-bold shadow-sm">
                         Daftar Atlet
                     </a>
                     <a href="{{ route('login') }}"
